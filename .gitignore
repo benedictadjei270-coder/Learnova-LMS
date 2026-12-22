@@ -1,2 +1,4 @@
 .vercel/
 01-sign-in.png
+.vercel
+.env*
