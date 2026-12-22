@@ -13,6 +13,10 @@
 
 .left-side {
     width: 40%;
+    display: flex;
+    flex-direction: column;
+    padding: 50px 25px;
+    overflow-wrap: anywhere;
     background-color: rgb(18, 58, 43);
 }
 
@@ -22,20 +26,39 @@
 }
 
 .learnova {
-    margin-left: 25px;
     color: white;
-    margin-top: 50px;
-    font-size: 45px;
-    margin-bottom: 20px;
+    font-size: min(45px, 7vw);
+    margin-bottom: 10px;
     font-weight: bold;
 }
 
 .LMS {
     color: rgb(199, 195, 195);
-    font-size: 8px;
+    font-size: 10px;
+    margin-bottom: auto;
+    padding-bottom: 30px;
 }
 
-.education {
+.education,
+.place {
     color: white;
-    font-size: 45px;
+    font-size: min(50px, 4.5vw);
+    font-weight: bold;
+}
+
+.place {
+    margin-bottom: 15px;
+}
+
+.Access {
+    color: rgb(199, 195, 195);
+    margin-bottom: auto;
+     margin-bottom: auto;
+    padding-bottom: 30px;
+}
+
+.academy {
+    color: rgb(199, 195, 195);
+    font-size: 10px;
+    font-weight: bold;
 }
