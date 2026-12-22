@@ -2,6 +2,7 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
 }
 
 .container {
@@ -21,5 +22,20 @@
 }
 
 .learnova {
-    
+    margin-left: 25px;
+    color: white;
+    margin-top: 50px;
+    font-size: 45px;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.LMS {
+    color: rgb(199, 195, 195);
+    font-size: 8px;
+}
+
+.education {
+    color: white;
+    font-size: 45px;
 }
