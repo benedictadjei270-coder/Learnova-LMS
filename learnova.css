@@ -1,0 +1,21 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    display: flex;
+    width: 100%;
+    min-height: 100vh;
+}
+
+.left-side {
+    width: 40%;
+    background-color: rgb(18, 58, 43);
+}
+
+.right-side {
+    width: 60%;
+    background-color: white;
+}
