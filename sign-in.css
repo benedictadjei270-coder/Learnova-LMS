@@ -32,7 +32,6 @@
 .right-side > * {
     width: 100%;
     max-width: 550px;
-    background-color: white;
 }
 
 .learnova {
@@ -193,17 +192,6 @@
     margin: 18px 0;
 }
 
-.sign-in-button {
-    background-color: rgb(23, 108, 73);
-    color: white;
-    width: 100%;
-    max-width: 550px;
-    height: 46px;
-    border: none;
-    border-radius: 6px;
-    cursor: pointer;
-}
-
 .sso-button {
     background-color: white;
     color: rgb(23, 108, 73);
@@ -231,4 +219,10 @@
 .need-help a:hover,
 .need-help a:focus-visible {
     text-decoration: underline;
+}
+
+[role="status"]:not(:empty) {
+    margin-top: 16px;
+    color: #923518;
+    font-size: 14px;
 }
