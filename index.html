@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <title>Learnova | Sign in</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="icon" type="image/svg+xml" href="learnova.svg">
+        <link rel="stylesheet" href="sign-in.css">
+    </head>
+    <body>
+        <div class="container">
+            <div class="left-side">
+                <p class="learnova">
+                    <img src="learnova.svg" alt="" width="54" height="54">
+                    learnova.
+                </p>
+                <p class="LMS">
+                    LEARNING PORTAL
+                </p>
+                <p class="education">
+                    Your education.
+                </p>
+                <p class="place">
+                    All in one place.
+                </p>
+                <p class="Access">
+                    Access your classes, submit coursework, check grades and stay connected with your school community.
+                </p>
+                <p class="academy">
+                    Learnova Academy &middot; Student & Instructor Portal
+                </p>
+            </div>
+            <form class="right-side" method="post">
+                <h1 class="welcome">Welcome back</h1>
+                <p class="sign-in">
+                    Sign in with your school account.
+                </p>
+                <label class="school-email" for="email">School email</label>
+                <input id="email" type="email" required autocomplete="username" class="school-email-form" placeholder="john.doe@students.livingstone.edu">
+                <label class="password" for="password">Password</label>
+                <input id="password" type="password" required autocomplete="current-password" class="password-form" placeholder="&bull;&bull;&bull;&bull;&bull;&bull;&bull;&bull;&bull;&bull;&bull;&bull;&bull;&bull;&bull;&bull;">
+                <div class="sign-in-options">
+                    <label class="check-box">
+                        <input type="checkbox">
+                        <span class="checkmark">Keep me signed in</span>
+                    </label>
+                    <a href="reset-password.html" class="forgot-password">Forgot password?</a>
+                </div>
+                <button type="submit" class="sign-in-button">Sign In</button>
+                <hr class="divider">
+                <button type="button" class="sso-button">
+                    Sign in with school SSO
+                </button>
+                <p role="status"></p>
+                <p class="need-help">
+                    Need help accessing your account?
+                    <a href="mailto:support@learnova.com">Contact IT Support.</a>
+                </p>
+            </form>
+        </div>
+        <script src="auth.js"></script>
+    </body>
+</html>
